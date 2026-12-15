@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Mali:wght@400;500&display=swap');
+
+.yuzumail {
+  width: 100%;
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 15px 0 20px;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.yuzumail summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding-top: 10px;
+  overflow: visible;
+  transition: padding .6s;
+}
+
+.yuzumail summary::-webkit-details-marker {
+  display: none;
+}
+
+.yuzumail .envelope {
+  position: relative;
+  width: 85%;
+  max-width: 330px;
+  aspect-ratio: 1.55;
+  margin: auto;
+  background: #f7bc7b;
+  border-radius: 22px;
+  box-shadow: 0 8px 0 #dc9c6020, 0 12px 25px #ad753525;
+}
+
+.yuzumail .envelope::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg,#ffdfb1,#ffc58b);
+  clip-path: polygon(0 0,50% 57%,100% 0,100% 100%,0 100%);
+  border-radius: 22px;
+  z-index: 2;
+}
+
+.yuzumail .envelope::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1.5px dashed #fff4dc;
+  border-radius: 16px;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.yuzumail .flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 69%;
+  background: linear-gradient(145deg,#fff0cd,#ffd59c);
+  clip-path: polygon(0 0,100% 0,100% 17%,54% 96%,50% 100%,46% 96%,0 17%);
+  border-radius: 22px;
+  transform-origin: top;
+  transition: transform .65s;
+  z-index: 3;
+}
+
+.yuzumail .orange {
+  position: absolute;
+  left: 50%;
+  top: 63%;
+  width: 56px;
+  height: 51px;
+  transform: translate(-50%,-50%);
+  z-index: 5;
+  transition: opacity .3s;
+  background:
+    radial-gradient(ellipse at 28% 25%,#fff0bd 0%,transparent 25%),
+    radial-gradient(circle at 30% 25%,#ffdf83,#ffbc55 45%,#f4a044 85%);
+  border: 1px solid #e6a04f;
+  border-radius: 46% 47% 44% 45%;
+  box-shadow: 0 4px 6px #bd813540;
+}
+
+.yuzumail .orange::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 27px;
+  width: 5px;
+  height: 12px;
+  background: #8b8750;
+  border-radius: 5px;
+}
+
+.yuzumail .orange::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 30px;
+  width: 20px;
+  height: 10px;
+  background: #a9b87a;
+  border-radius: 100% 0 100% 0;
+  transform: rotate(-15deg);
+}
+
+.yuzumail .paper {
+  width: 100%;
+  min-height: 300px;
+  box-sizing: border-box;
+  margin: 20px auto 0;
+  padding: 30px;
+  background: #fffdf6;
+  border: 1px solid #efdfc5;
+  border-radius: 5px;
+  box-shadow: 0 5px 20px #b8956520;
+  transform-origin: top;
+  color: #68543e;
+  font-family: 'Mali',Tahoma,sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 2;
+  text-align: left;
+  overflow-wrap: break-word;
+}
+
+.yuzumail[open] summary {
+  padding-top: 150px;
+}
+
+.yuzumail[open] .flap {
+  transform: scaleY(-1);
+  z-index: 1;
+}
+
+.yuzumail[open] .orange {
+  opacity: 0;
+}
+
+.yuzumail[open] .paper {
+  animation: yuzu-unfold 1.2s both;
+}
+
+.yuzumail:not([open]) summary:hover .envelope {
+  animation: yuzu-wiggle .7s infinite;
+}
+
+@keyframes yuzu-wiggle {
+  0%,100% {transform:rotate(0deg)}
+  25% {transform:rotate(-3deg)}
+  75% {transform:rotate(3deg)}
+}
+
+@keyframes yuzu-unfold {
+  0% {opacity:0;transform:scaleY(.01)}
+  40% {opacity:1;transform:scaleY(.3)}
+  100% {opacity:1;transform:scaleY(1)}
+}
