@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Itim&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Itim&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
 
 @keyframes memoryshake {
     0%, 55%, 100% { transform: rotate(0); }
@@ -52,7 +52,6 @@
     --mmrf-accent1: #AD6E85;
     --mmrf-accent2: #6586A5;
     --mmrf-accent3: #92734F;
-
     width: 100%;
     max-width: 800px;
     margin: 25px auto;
@@ -62,858 +61,900 @@
     background-size: 18px 18px;
     padding: 30px;
     color: var(--mmrf-body);
-    font-family: 'Itim', sans-serif;
+    font-family: "Itim", sans-serif;
     font-size: 16px;
     line-height: 1.9;
     overflow-wrap: break-word;
     border: 1px solid var(--mmrf-dot);
     border-radius: 20px;
     box-shadow:0 5px 20px #00000015;
-
-    &[theme="strawberry-matcha"] {
-        --mmrf-paper: #FFF8EE;
-        --mmrf-dot: #E4DFCC;
-        --mmrf-main: #78966B;
-        --mmrf-ink: #526B48;
-        --mmrf-gift: #E8A6B8;
-        --mmrf-giftlight: #F6D1DA;
-        --mmrf-ribbon: #78966B;
-        --mmrf-ribbonlight: #C5D7B4;
-        --mmrf-tag: #F5DDA8;
-        --mmrf-tagink: #92734F;
-        --mmrf-body: #79584D;
-        --mmrf-card1: #F9E2E8;
-        --mmrf-card2: #E4ECD9;
-        --mmrf-card3: #F9EDCF;
-        --mmrf-accent1: #AD6E85;
-        --mmrf-accent2: #607C52;
-        --mmrf-accent3: #92734F;
-    }
-
-    &[theme="strawberry-chocolate"] {
-        --mmrf-paper: #FFF6EA;
-        --mmrf-dot: #EAD8C7;
-        --mmrf-main: #A65B70;
-        --mmrf-ink: #795347;
-        --mmrf-gift: #E7A0B0;
-        --mmrf-giftlight: #F5CBD5;
-        --mmrf-ribbon: #795347;
-        --mmrf-ribbonlight: #C6A18C;
-        --mmrf-tag: #F5E3CD;
-        --mmrf-tagink: #795347;
-        --mmrf-body: #795347;
-        --mmrf-card1: #F8DDE4;
-        --mmrf-card2: #EAD8CA;
-        --mmrf-card3: #F6E7D1;
-        --mmrf-accent1: #A65B70;
-        --mmrf-accent2: #795347;
-        --mmrf-accent3: #94714F;
-    }
-
-    &[theme="cherry-vanilla"] {
-        --mmrf-paper: #FFF5E4;
-        --mmrf-dot: #EAD7BB;
-        --mmrf-main: #B94B60;
-        --mmrf-ink: #944052;
-        --mmrf-gift: #F3C2CB;
-        --mmrf-giftlight: #FBE0E4;
-        --mmrf-ribbon: #B94B60;
-        --mmrf-ribbonlight: #E88A9C;
-        --mmrf-tag: #E6CB96;
-        --mmrf-tagink: #79554C;
-        --mmrf-body: #79554C;
-        --mmrf-card1: #F9DDE3;
-        --mmrf-card2: #F3E2BF;
-        --mmrf-card3: #FBE9D7;
-        --mmrf-accent1: #B94B60;
-        --mmrf-accent2: #947345;
-        --mmrf-accent3: #A76E57;
-    }
-
-    &[theme="blueberry-milk"] {
-        --mmrf-paper: #FAF8FF;
-        --mmrf-dot: #E2DBF1;
-        --mmrf-main: #8877B0;
-        --mmrf-ink: #6D5D98;
-        --mmrf-gift: #C5B9E7;
-        --mmrf-giftlight: #E6DFF6;
-        --mmrf-ribbon: #A9CDE5;
-        --mmrf-ribbonlight: #DCEEF9;
-        --mmrf-tag: #E5DDF5;
-        --mmrf-tagink: #756787;
-        --mmrf-body: #756787;
-        --mmrf-card1: #EEE4F7;
-        --mmrf-card2: #E0EDF8;
-        --mmrf-card3: #F8E4ED;
-        --mmrf-accent1: #8877B0;
-        --mmrf-accent2: #6586A5;
-        --mmrf-accent3: #AD6E85;
-    }
-
-    &[theme="peach-soda"] {
-        --mmrf-paper: #FFFAF1;
-        --mmrf-dot: #EBDCCB;
-        --mmrf-main: #CB806C;
-        --mmrf-ink: #A76352;
-        --mmrf-gift: #F4B7A0;
-        --mmrf-giftlight: #FADCCE;
-        --mmrf-ribbon: #9FC8B9;
-        --mmrf-ribbonlight: #D6EBE3;
-        --mmrf-tag: #F9DFA9;
-        --mmrf-tagink: #947345;
-        --mmrf-body: #896C60;
-        --mmrf-card1: #FBE2D8;
-        --mmrf-card2: #E0EFE8;
-        --mmrf-card3: #FAEDCF;
-        --mmrf-accent1: #B87562;
-        --mmrf-accent2: #628F7F;
-        --mmrf-accent3: #947345;
-    }
-
-    &[theme="midnight-muse"] {
-        --mmrf-paper: #F0EEE9;
-        --mmrf-dot: #D4D8DF;
-        --mmrf-main: #465A78;
-        --mmrf-ink: #34445C;
-        --mmrf-gift: #465A78;
-        --mmrf-giftlight: #8192AC;
-        --mmrf-ribbon: #C2C9D4;
-        --mmrf-ribbonlight: #E8ECF1;
-        --mmrf-tag: #D9C9A9;
-        --mmrf-tagink: #55452F;
-        --mmrf-body: #393F49;
-        --mmrf-card1: #E0E5ED;
-        --mmrf-card2: #D9DFE8;
-        --mmrf-card3: #E9E1D3;
-        --mmrf-accent1: #465A78;
-        --mmrf-accent2: #34445C;
-        --mmrf-accent3: #78613D;
-    }
-
-    &[theme="black-cherry"] {
-        --mmrf-paper: #F7EFEC;
-        --mmrf-dot: #E5D1D7;
-        --mmrf-main: #702C45;
-        --mmrf-ink: #542237;
-        --mmrf-gift: #702C45;
-        --mmrf-giftlight: #B96980;
-        --mmrf-ribbon: #292329;
-        --mmrf-ribbonlight: #777078;
-        --mmrf-tag: #EBDDD9;
-        --mmrf-tagink: #702C45;
-        --mmrf-body: #49353D;
-        --mmrf-card1: #EED6DF;
-        --mmrf-card2: #E4DCE2;
-        --mmrf-card3: #EFE1D8;
-        --mmrf-accent1: #702C45;
-        --mmrf-accent2: #554454;
-        --mmrf-accent3: #805343;
-    }
-
-    &[theme="vintage-denim"] {
-        --mmrf-paper: #F1E8D9;
-        --mmrf-dot: #D8D2C7;
-        --mmrf-main: #344D65;
-        --mmrf-ink: #344D65;
-        --mmrf-gift: #344D65;
-        --mmrf-giftlight: #819BB1;
-        --mmrf-ribbon: #C1A17B;
-        --mmrf-ribbonlight: #E6C9A3;
-        --mmrf-tag: #E8D5B6;
-        --mmrf-tagink: #674A30;
-        --mmrf-body: #49443D;
-        --mmrf-card1: #DCE5EB;
-        --mmrf-card2: #E9DCC9;
-        --mmrf-card3: #E4E0D6;
-        --mmrf-accent1: #344D65;
-        --mmrf-accent2: #78583B;
-        --mmrf-accent3: #655C4E;
-    }
-
-    &[theme="dirty-martini"] {
-        --mmrf-paper: #F0EBDD;
-        --mmrf-dot: #D9D9C6;
-        --mmrf-main: #536044;
-        --mmrf-ink: #343C30;
-        --mmrf-gift: #818B60;
-        --mmrf-giftlight: #B8C19B;
-        --mmrf-ribbon: #C6BB8B;
-        --mmrf-ribbonlight: #E9DFC0;
-        --mmrf-tag: #E4D7AF;
-        --mmrf-tagink: #514B32;
-        --mmrf-body: #45483A;
-        --mmrf-card1: #E1E5D4;
-        --mmrf-card2: #E9E1C9;
-        --mmrf-card3: #D9DFD2;
-        --mmrf-accent1: #536044;
-        --mmrf-accent2: #71613D;
-        --mmrf-accent3: #465742;
-    }
-
-    &[theme="chrome-hearts"] {
-        --mmrf-paper: #F0F0F0;
-        --mmrf-dot: #D4D5D8;
-        --mmrf-main: #35363C;
-        --mmrf-ink: #252525;
-        --mmrf-gift: #252525;
-        --mmrf-giftlight: #777981;
-        --mmrf-ribbon: #C4C6CC;
-        --mmrf-ribbonlight: #F5F5F7;
-        --mmrf-tag: #D9DBE0;
-        --mmrf-tagink: #35363C;
-        --mmrf-body: #35363C;
-        --mmrf-card1: #E1E2E6;
-        --mmrf-card2: #D4D6DB;
-        --mmrf-card3: #E9E9EB;
-        --mmrf-accent1: #35363C;
-        --mmrf-accent2: #454851;
-        --mmrf-accent3: #55565C;
-    }
-
-    &[theme="burnt-espresso"] {
-        --mmrf-paper: #EDE0CF;
-        --mmrf-dot: #D8C5B2;
-        --mmrf-main: #624437;
-        --mmrf-ink: #392C29;
-        --mmrf-gift: #805748;
-        --mmrf-giftlight: #BB906B;
-        --mmrf-ribbon: #392C29;
-        --mmrf-ribbonlight: #84675A;
-        --mmrf-tag: #E5C8A2;
-        --mmrf-tagink: #624437;
-        --mmrf-body: #4E3A32;
-        --mmrf-card1: #E5D1BD;
-        --mmrf-card2: #DCC7B8;
-        --mmrf-card3: #EBDCC9;
-        --mmrf-accent1: #624437;
-        --mmrf-accent2: #79503B;
-        --mmrf-accent3: #705331;
-    }
-
-    &[theme="after-hours"] {
-        --mmrf-paper: #EDEAF3;
-        --mmrf-dot: #D8D2E5;
-        --mmrf-main: #64547E;
-        --mmrf-ink: #423653;
-        --mmrf-gift: #423653;
-        --mmrf-giftlight: #80729B;
-        --mmrf-ribbon: #A39AC1;
-        --mmrf-ribbonlight: #D7D0E8;
-        --mmrf-tag: #DBD4EA;
-        --mmrf-tagink: #51436D;
-        --mmrf-body: #463D55;
-        --mmrf-card1: #E2DCEC;
-        --mmrf-card2: #D8DFEA;
-        --mmrf-card3: #E9DFE7;
-        --mmrf-accent1: #64547E;
-        --mmrf-accent2: #475C78;
-        --mmrf-accent3: #79566F;
-    }
-
-    &[theme="retro-valentine"] {
-        --mmrf-paper: #F4E6D1;
-        --mmrf-dot: #E3D1C0;
-        --mmrf-main: #812E3E;
-        --mmrf-ink: #702638;
-        --mmrf-gift: #812E3E;
-        --mmrf-giftlight: #DB8898;
-        --mmrf-ribbon: #7896A8;
-        --mmrf-ribbonlight: #BDD0DB;
-        --mmrf-tag: #EBD5A8;
-        --mmrf-tagink: #69482F;
-        --mmrf-body: #55443D;
-        --mmrf-card1: #F0D4D8;
-        --mmrf-card2: #DCE5E9;
-        --mmrf-card3: #EEDFC3;
-        --mmrf-accent1: #812E3E;
-        --mmrf-accent2: #45677B;
-        --mmrf-accent3: #785333;
-    }
-
-    &[theme="mint-chocolate"] {
-        --mmrf-paper: #EFF9F3;
-        --mmrf-dot: #C5DED0;
-        --mmrf-main: #795548;
-        --mmrf-ink: #624438;
-        --mmrf-gift: #9ED8C0;
-        --mmrf-giftlight: #D1F0E1;
-        --mmrf-ribbon: #795548;
-        --mmrf-ribbonlight: #B8957D;
-        --mmrf-tag: #DCC3AC;
-        --mmrf-tagink: #624438;
-        --mmrf-body: #624438;
-        --mmrf-card1: #DDF3E8;
-        --mmrf-card2: #EAD8CA;
-        --mmrf-card3: #E7F5EE;
-        --mmrf-accent1: #527D69;
-        --mmrf-accent2: #795548;
-        --mmrf-accent3: #628F7F;
-    }
-
-    &[theme="midnight-blue"] {
-        --mmrf-paper: #25334B;
-        --mmrf-dot: #394B65;
-        --mmrf-main: #DCE5F6;
-        --mmrf-ink: #A9BCD9;
-        --mmrf-gift: #526C99;
-        --mmrf-giftlight: #394B65;
-        --mmrf-ribbon: #A9BCD9;
-        --mmrf-ribbonlight: #DCE5F6;
-        --mmrf-tag: #A9BCD9;
-        --mmrf-tagink: #151D30;
-        --mmrf-body: #DCE5F6;
-        --mmrf-card1: #435773;
-        --mmrf-card2: #394B65;
-        --mmrf-card3: #435773;
-        --mmrf-accent1: #A9BCD9;
-        --mmrf-accent2: #DCE5F6;
-        --mmrf-accent3: #A9BCD9;
-        --mmrf-answer-bg: #D5DFEE;
-        --mmrf-answer-ink: #293B55;
-    }
-
-    &[theme="dark-cherry"] {
-        --mmrf-paper: #35232E;
-        --mmrf-dot: #503342;
-        --mmrf-main: #F3CCD7;
-        --mmrf-ink: #D898AA;
-        --mmrf-gift: #A34A65;
-        --mmrf-giftlight: #503342;
-        --mmrf-ribbon: #D898AA;
-        --mmrf-ribbonlight: #F3CCD7;
-        --mmrf-tag: #D898AA;
-        --mmrf-tagink: #21151D;
-        --mmrf-body: #F3CCD7;
-        --mmrf-card1: #624052;
-        --mmrf-card2: #503342;
-        --mmrf-card3: #624052;
-        --mmrf-accent1: #D898AA;
-        --mmrf-accent2: #F3CCD7;
-        --mmrf-accent3: #D898AA;
-        --mmrf-answer-bg: #EAD2DB;
-        --mmrf-answer-ink: #623345;
-    }
-
-    &[theme="dark-matcha"] {
-        --mmrf-paper: #29372B;
-        --mmrf-dot: #3D5039;
-        --mmrf-main: #DCE8CB;
-        --mmrf-ink: #B8C99A;
-        --mmrf-gift: #6B865C;
-        --mmrf-giftlight: #3D5039;
-        --mmrf-ribbon: #B8C99A;
-        --mmrf-ribbonlight: #DCE8CB;
-        --mmrf-tag: #B8C99A;
-        --mmrf-tagink: #1B241D;
-        --mmrf-body: #DCE8CB;
-        --mmrf-card1: #485C42;
-        --mmrf-card2: #3D5039;
-        --mmrf-card3: #485C42;
-        --mmrf-accent1: #B8C99A;
-        --mmrf-accent2: #DCE8CB;
-        --mmrf-accent3: #B8C99A;
-        --mmrf-answer-bg: #D9E2CD;
-        --mmrf-answer-ink: #34432E;
-    }
-
-    &[theme="black-chocolate"] {
-        --mmrf-paper: #382A24;
-        --mmrf-dot: #503B30;
-        --mmrf-main: #EBD5BD;
-        --mmrf-ink: #C69A70;
-        --mmrf-gift: #90664C;
-        --mmrf-giftlight: #503B30;
-        --mmrf-ribbon: #C69A70;
-        --mmrf-ribbonlight: #EBD5BD;
-        --mmrf-tag: #C69A70;
-        --mmrf-tagink: #251C19;
-        --mmrf-body: #EBD5BD;
-        --mmrf-card1: #60483A;
-        --mmrf-card2: #503B30;
-        --mmrf-card3: #60483A;
-        --mmrf-accent1: #C69A70;
-        --mmrf-accent2: #EBD5BD;
-        --mmrf-accent3: #C69A70;
-        --mmrf-answer-bg: #E5D5C4;
-        --mmrf-answer-ink: #594034;
-    }
-
-    &[theme="dark-amethyst"] {
-        --mmrf-paper: #33283F;
-        --mmrf-dot: #493957;
-        --mmrf-main: #E5D8F7;
-        --mmrf-ink: #BDA5E3;
-        --mmrf-gift: #8066A0;
-        --mmrf-giftlight: #493957;
-        --mmrf-ribbon: #BDA5E3;
-        --mmrf-ribbonlight: #E5D8F7;
-        --mmrf-tag: #BDA5E3;
-        --mmrf-tagink: #211A2D;
-        --mmrf-body: #E5D8F7;
-        --mmrf-card1: #574368;
-        --mmrf-card2: #493957;
-        --mmrf-card3: #574368;
-        --mmrf-accent1: #BDA5E3;
-        --mmrf-accent2: #E5D8F7;
-        --mmrf-accent3: #BDA5E3;
-        --mmrf-answer-bg: #E0D5EE;
-        --mmrf-answer-ink: #4D3B63;
-    }
-
-    &[theme="obsidian-silver"] {
-        --mmrf-paper: #29292D;
-        --mmrf-dot: #414147;
-        --mmrf-main: #F4F4F6;
-        --mmrf-ink: #C9CBD2;
-        --mmrf-gift: #55555E;
-        --mmrf-giftlight: #777780;
-        --mmrf-ribbon: #E4E5EB;
-        --mmrf-ribbonlight: #F5F5F7;
-        --mmrf-tag: #E4E5EB;
-        --mmrf-tagink: #171719;
-        --mmrf-body: #ECECF0;
-        --mmrf-card1: #414148;
-        --mmrf-card2: #414147;
-        --mmrf-card3: #414148;
-        --mmrf-accent1: #C9CBD2;
-        --mmrf-accent2: #ECECF0;
-        --mmrf-accent3: #C9CBD2;
-        --mmrf-answer-bg: #DADCE1;
-        --mmrf-answer-ink: #35363C;
-    }
-
-    &[theme="black-pumpkin"] {
-        --mmrf-paper: #29292B;
-        --mmrf-dot: #49413A;
-        --mmrf-main: #F9DFBE;
-        --mmrf-ink: #F4B879;
-        --mmrf-gift: #ED8B32;
-        --mmrf-giftlight: #FFB76B;
-        --mmrf-ribbon: #414146;
-        --mmrf-ribbonlight: #77777D;
-        --mmrf-tag: #F4B879;
-        --mmrf-tagink: #70401D;
-        --mmrf-body: #F9DFBE;
-        --mmrf-card1: #484039;
-        --mmrf-card2: #55483D;
-        --mmrf-card3: #4C4037;
-        --mmrf-accent1: #F4B879;
-        --mmrf-accent2: #F9DFBE;
-        --mmrf-accent3: #F4B879;
-        --mmrf-answer-bg: #F9DFBE;
-        --mmrf-answer-ink: #70401D;
-    }
-
-    .memoryhead {
-        text-align: center;
-        padding: 5px 0 0;
-
-        p.mmrftitle {
-            font-family: 'Nunito', sans-serif;
-            font-size: 11px;
-            font-weight: 800;
-            letter-spacing: 3px;
-            color: var(--mmrf-main);
-            margin-top: 10px;
-            margin-bottom: 0;
-        }
-
-        .memorytitle {
-            font-family: 'Balsamiq Sans', 'Comic Sans MS', sans-serif;
-            font-size: clamp(30px, 7vw, 65px);
-            font-weight: 700;
-            color: var(--mmrf-main);
-            text-shadow: 3px 3px var(--mmrf-dot);
-            line-height: 1.3;
-            margin: 15px 0;
-        }
-
-        p.mmrfsubtitle {
-            font-family: 'Nunito', sans-serif;
-            font-size: 14px;
-            color: var(--mmrf-body);
-            font-style: italic;
-        }
-
-        .memoryname {
-            display: inline-block;
-            background: var(--mmrf-tag);
-            color: var(--mmrf-tagink);
-            padding: 5px 25px;
-            border-radius: 30px;
-            margin-top: 18px;
-            font-family: 'Nunito', sans-serif;
-            font-size: 13px;
-            font-weight: 800;
-        }
-    }
-
-    summary::-webkit-details-marker { display: none; }
-    summary::marker{ content: ""; }
-
-    details.memorybox {
-        width: 100%;
-        margin: 0;
-        padding: 0;
-
-        > summary {
-            display: block;
-            list-style: none;
-            cursor: pointer;
-            text-align: center;
-            padding: 0 0 15px;
-
-            .memorygift {
-                position: relative;
-                width: 250px;
-                max-width: 100%;
-                height: 215px;
-                margin: 5px auto 0;
-                transform-origin: 50% 85%;
-                transition: .5s ease both;
-
-                &::before {
-                    content: "";
-                    position: absolute;
-                    bottom: 7px;
-                    left: 12%;
-                    width: 76%;
-                    height: 16px;
-                    background: var(--mmrf-gift);
-                    border-radius: 50%;
-                    filter: blur(5px);
-                    opacity: .4;
-                }
-
-                .memorygiftbody {
-                    position: absolute;
-                    bottom: 20px;
-                    left: 8%;
-                    width: 84%;
-                    height: 115px;
-                    background: linear-gradient(110deg, var(--mmrf-giftlight), var(--mmrf-gift));
-                    border: 1px solid var(--mmrf-gift);
-                    border-radius: 5px 5px 16px 16px;
-                    box-sizing: border-box;
-                    overflow: hidden;
-                    box-shadow: inset -12px 0 0 #00000008, 0 6px 12px #00000012;
-
-                    &::before {
-                        content: "";
-                        position: absolute;
-                        inset: 0;
-                        background-image: radial-gradient(#FFFFFF 2px, transparent 2px);
-                        background-size: 23px 23px;
-                        opacity: .8;
-                    }
-
-                    .memoryribbon {
-                        position: absolute;
-                        top: 0;
-                        bottom: 0;
-                        left: 42%;
-                        width: 16%;
-                        background: linear-gradient(90deg, var(--mmrf-ribbon), var(--mmrf-ribbonlight), var(--mmrf-ribbon));
-                    }
-
-                    .memorytag {
-                        position: absolute;
-                        left: 50%;
-                        top: 50%;
-                        transform: translate(-50%,-50%) rotate(-5deg);
-                        background: var(--mmrf-tag);
-                        border: 1px solid #00000008;
-                        border-radius: 4px;
-                        padding: 7px 15px;
-                        font-family: 'Balsamiq Sans', sans-serif;
-                        font-size: 12px;
-                        color: var(--mmrf-tagink);
-                        line-height: 1.5;
-                        box-shadow: 1px 2px 4px #00000012;
-                    }
-                }
-
-                .memorylid {
-                    position: absolute;
-                    bottom: 125px;
-                    left: 3%;
-                    width: 94%;
-                    height: 40px;
-                    transition: transform .65s cubic-bezier(.2,.8,.2,1);
-                    z-index: 3;
-
-                    &::before {
-                        content: "";
-                        position: absolute;
-                        bottom: 0;
-                        left: 0;
-                        width: 100%;
-                        height: 40px;
-                        background: linear-gradient(180deg, var(--mmrf-giftlight),var(--mmrf-gift));
-                        border: 1px solid var(--mmrf-gift);
-                        border-radius: 9px;
-                        box-sizing: border-box;
-                        box-shadow: 0 5px 5px #00000015;
-                    }
-
-                    .memoryribbon {
-                        position: absolute;
-                        bottom: 0;
-                        left: 42%;
-                        width: 16%;
-                        height: 40px;
-                        background: linear-gradient(90deg, var(--mmrf-ribbon), var(--mmrf-ribbonlight), var(--mmrf-ribbon));
-                    }
-
-                    .memorybow {
-                        position: absolute;
-                        left: 50%;
-                        bottom: 32px;
-                        width: 65px;
-                        height: 42px;
-                        border: 1px solid var(--mmrf-ribbon);
-                        box-shadow: inset 0 -5px 8px #00000008;
-
-                        &[l] {
-                            transform: translateX(-95%) rotate(22deg);
-                            background: linear-gradient(135deg, var(--mmrf-ribbonlight), var(--mmrf-ribbon));
-                            border-radius: 60% 55% 15% 60%;
-                        }
-
-                        &[r] {
-                            transform: translateX(-5%) rotate(-22deg);
-                            background: linear-gradient(225deg, var(--mmrf-ribbonlight), var(--mmrf-ribbon));
-                            border-radius: 55% 60% 60% 15%;
-                        }
-                    }
-
-                    .memorybowtail {
-                        position: absolute;
-                        left: 50%;
-                        bottom: 4px;
-                        width: 23px;
-                        height: 55px;
-                        background: var(--mmrf-ribbon);
-                        clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
-
-                        &[l] { transform: translateX(-110%) rotate(35deg); }
-                        &[r] { transform: translateX(10%) rotate(-35deg); }
-                    }
-
-                    .memorybowcenter {
-                        position: absolute;
-                        left: 50%;
-                        bottom: 30px;
-                        transform: translateX(-50%);
-                        width: 28px;
-                        height: 24px;
-                        border-radius: 9px;
-                        background: linear-gradient(135deg, var(--mmrf-ribbonlight), var(--mmrf-ribbon));
-                        border: 1px solid var(--mmrf-ribbon);
-                    }
-                }
-            }
-
-            h1 {
-                font-family: 'Balsamiq Sans', 'Comic Sans MS', sans-serif;
-                font-size: 25px;
-                font-weight: 700;
-                color: var(--mmrf-main);
-                line-height: 1.4;
-                margin: 0;
-
-                & + br { display: none; }
-            }
-
-            &::after {
-                content: "Click to unwrap my memories ♡";
-                display: block;
-                font-family: 'Nunito', sans-serif;
-                font-size: 11px;
-                font-weight: 700;
-                letter-spacing: 1px;
-                color: var(--mmrf-ink);
-                margin-top: 8px;
-            }
-        }
-
-        .memoryinside {
-            padding-top: 10px;
-
-            details.memorywrapped {
-                width: 100%;
-                max-width: 400px;
-                margin: 15px auto 25px;
-
-                > summary {
-                    display: block;
-                    list-style: none;
-                    cursor: pointer;
-                    text-align: center;
-                    background: var(--mmrf-card2);
-                    border: 1px dashed var(--mmrf-accent2);
-                    border-radius: 15px;
-                    padding: 15px;
-
-                    &::before {
-                        content: "📷 My Wrapped 2026";
-                        font-family: 'Balsamiq Sans', sans-serif;
-                        font-size: 22px;
-                        font-weight: 700;
-                        color: var(--mmrf-accent2);
-                    }
-
-                    &::after {
-                        display: block;
-                        content: "Click to reveal my photo ♡";
-                        font-family: 'Nunito', sans-serif;
-                        font-size: 11px;
-                        color: var(--mmrf-accent2);
-                    }
-                }
-
-                .wrappedphoto {
-                    text-align: center;
-                    padding: 35px 10px 20px;
-
-                    .wrappedphotopic {
-                        position: relative;
-                        display: inline-block;
-                        width: 90%;
-                        max-width: 320px;
-                        background: #fff;
-                        padding: 10px 10px 15px;
-                        box-sizing: border-box;
-                        transform: rotate(-3deg);
-                        box-shadow: 3px 5px 12px #00000018;
-
-                        &::before {
-                            content: "";
-                            position: absolute;
-                            top:-12px;
-                            left: 50%;
-                            transform: translateX(-50%) rotate(6deg);
-                            width: 90px;
-                            height: 25px;
-                            background: repeating-linear-gradient(90deg, var(--mmrf-ribbon) 0px, var(--mmrf-ribbon) 8px, var(--mmrf-ribbonlight) 8px, var(--mmrf-ribbonlight) 12px);
-                            opacity: .8;
-                            z-index: 1;
-                        }
-
-                        img {
-                            display: block;
-                            width: 100%;
-                            height: auto;
-                        }
-
-                        .wrappedphototxt {
-                            font-family: 'Balsamiq Sans', sans-serif;
-                            color: var(--mmrf-main);
-                            font-size: 15px;
-                            margin-top: 10px;
-                        }
-
-                        &::after {
-                            content: "🧸";
-                            position: absolute;
-                            bottom: -12px;
-                            right: -10px;
-                            font-size: 30px;
-                        }
-                    }
-                }
-            }
-
-            .memorycontent {
-                width: 100%;
-
-                .memorycard {
-                    border: 1px dashed var(--mmrf-accent);
-                    border-radius: 15px;
-                    padding: 18px;
-                    margin: 20px 0;
-                    background: var(--mmrf-card);
-
-                    &:nth-of-type(3n+1) { --mmrf-card: var(--mmrf-card1); --mmrf-accent: var(--mmrf-accent1); }
-                    &:nth-of-type(3n+2) { --mmrf-card: var(--mmrf-card2); --mmrf-accent: var(--mmrf-accent2); }
-                    &:nth-of-type(3n+3) { --mmrf-card: var(--mmrf-card3); --mmrf-accent: var(--mmrf-accent3); }
-
-                    .memorynumber {
-                        font-family: 'Nunito', sans-serif;
-                        color: var(--mmrf-accent);
-                        font-size: 11px;
-                        font-weight: 800;
-                        letter-spacing: 2px;
-                    }
-
-                    .memoryheading {
-                        font-family: 'Balsamiq Sans', sans-serif;
-                        color: var(--mmrf-accent);
-                        font-size: 26px;
-                        font-weight: 700;
-                        line-height: 1.4;
-                        margin: 8px 0 15px;
-                    }
-
-                    .memoryanswer {
-                        background: var(--mmrf-answer-bg, #FFFDF9);
-                        color: var(--mmrf-answer-ink, var(--mmrf-body));
-                        border-radius: 10px;
-                        padding: 20px;
-                        text-align: left;
-
-                        .memoryquestion {
-                            font-weight: bold;
-                            color: var(--mmrf-answer-ink, var(--mmrf-accent));
-                            margin-bottom: 12px;
-                        }
-
-                        .memorytext {
-                            white-space: pre-wrap;
-                            overflow-wrap: break-word;
-                        }
-                    }
-                }
-            }
-        }
-    }
-
-    details.memorybox:not([open]) {
-        > summary .memorygift { animation: memoryshake 2.5s ease-in-out infinite; }
-        > summary:hover .memorygift{ animation: memorywiggle .45s ease-in-out infinite; }
-    }
-
-    details.memorybox[open] {
-        > summary::after { content: "Click to close my memories ♡"; }
-        > summary {
-            .memorygift {
-                margin-top: 75px !important;
-                animation: none;
-
-                .memorylid { transform: translate(20px,-65px) rotate(13deg) !important; }
-            }
-        }
-
-        .memoryinside {
-            animation: memoryreveal .7s ease both;
-            details.memorywrapped[open] > summary::after { content: "Click to hide my photo ♡"; }
-            details.memorywrapped[open] .wrappedphoto  { animation: memoryreveal .5s ease both; }
-        }
-    }
+}
+
+.memoryframe[theme="strawberry-matcha"] {
+    --mmrf-paper: #FFF8EE;
+    --mmrf-dot: #E4DFCC;
+    --mmrf-main: #78966B;
+    --mmrf-ink: #526B48;
+    --mmrf-gift: #E8A6B8;
+    --mmrf-giftlight: #F6D1DA;
+    --mmrf-ribbon: #78966B;
+    --mmrf-ribbonlight: #C5D7B4;
+    --mmrf-tag: #F5DDA8;
+    --mmrf-tagink: #92734F;
+    --mmrf-body: #79584D;
+    --mmrf-card1: #F9E2E8;
+    --mmrf-card2: #E4ECD9;
+    --mmrf-card3: #F9EDCF;
+    --mmrf-accent1: #AD6E85;
+    --mmrf-accent2: #607C52;
+    --mmrf-accent3: #92734F;
+}
+
+.memoryframe[theme="strawberry-chocolate"] {
+    --mmrf-paper: #FFF6EA;
+    --mmrf-dot: #EAD8C7;
+    --mmrf-main: #A65B70;
+    --mmrf-ink: #795347;
+    --mmrf-gift: #E7A0B0;
+    --mmrf-giftlight: #F5CBD5;
+    --mmrf-ribbon: #795347;
+    --mmrf-ribbonlight: #C6A18C;
+    --mmrf-tag: #F5E3CD;
+    --mmrf-tagink: #795347;
+    --mmrf-body: #795347;
+    --mmrf-card1: #F8DDE4;
+    --mmrf-card2: #EAD8CA;
+    --mmrf-card3: #F6E7D1;
+    --mmrf-accent1: #A65B70;
+    --mmrf-accent2: #795347;
+    --mmrf-accent3: #94714F;
+}
+
+.memoryframe[theme="cherry-vanilla"] {
+    --mmrf-paper: #FFF5E4;
+    --mmrf-dot: #EAD7BB;
+    --mmrf-main: #B94B60;
+    --mmrf-ink: #944052;
+    --mmrf-gift: #F3C2CB;
+    --mmrf-giftlight: #FBE0E4;
+    --mmrf-ribbon: #B94B60;
+    --mmrf-ribbonlight: #E88A9C;
+    --mmrf-tag: #E6CB96;
+    --mmrf-tagink: #79554C;
+    --mmrf-body: #79554C;
+    --mmrf-card1: #F9DDE3;
+    --mmrf-card2: #F3E2BF;
+    --mmrf-card3: #FBE9D7;
+    --mmrf-accent1: #B94B60;
+    --mmrf-accent2: #947345;
+    --mmrf-accent3: #A76E57;
+}
+
+.memoryframe[theme="blueberry-milk"] {
+    --mmrf-paper: #FAF8FF;
+    --mmrf-dot: #E2DBF1;
+    --mmrf-main: #8877B0;
+    --mmrf-ink: #6D5D98;
+    --mmrf-gift: #C5B9E7;
+    --mmrf-giftlight: #E6DFF6;
+    --mmrf-ribbon: #A9CDE5;
+    --mmrf-ribbonlight: #DCEEF9;
+    --mmrf-tag: #E5DDF5;
+    --mmrf-tagink: #756787;
+    --mmrf-body: #756787;
+    --mmrf-card1: #EEE4F7;
+    --mmrf-card2: #E0EDF8;
+    --mmrf-card3: #F8E4ED;
+    --mmrf-accent1: #8877B0;
+    --mmrf-accent2: #6586A5;
+    --mmrf-accent3: #AD6E85;
+}
+
+.memoryframe[theme="peach-soda"] {
+    --mmrf-paper: #FFFAF1;
+    --mmrf-dot: #EBDCCB;
+    --mmrf-main: #CB806C;
+    --mmrf-ink: #A76352;
+    --mmrf-gift: #F4B7A0;
+    --mmrf-giftlight: #FADCCE;
+    --mmrf-ribbon: #9FC8B9;
+    --mmrf-ribbonlight: #D6EBE3;
+    --mmrf-tag: #F9DFA9;
+    --mmrf-tagink: #947345;
+    --mmrf-body: #896C60;
+    --mmrf-card1: #FBE2D8;
+    --mmrf-card2: #E0EFE8;
+    --mmrf-card3: #FAEDCF;
+    --mmrf-accent1: #B87562;
+    --mmrf-accent2: #628F7F;
+    --mmrf-accent3: #947345;
+}
+
+.memoryframe[theme="midnight-muse"] {
+    --mmrf-paper: #F0EEE9;
+    --mmrf-dot: #D4D8DF;
+    --mmrf-main: #465A78;
+    --mmrf-ink: #34445C;
+    --mmrf-gift: #465A78;
+    --mmrf-giftlight: #8192AC;
+    --mmrf-ribbon: #C2C9D4;
+    --mmrf-ribbonlight: #E8ECF1;
+    --mmrf-tag: #D9C9A9;
+    --mmrf-tagink: #55452F;
+    --mmrf-body: #393F49;
+    --mmrf-card1: #E0E5ED;
+    --mmrf-card2: #D9DFE8;
+    --mmrf-card3: #E9E1D3;
+    --mmrf-accent1: #465A78;
+    --mmrf-accent2: #34445C;
+    --mmrf-accent3: #78613D;
+}
+
+.memoryframe[theme="black-cherry"] {
+    --mmrf-paper: #F7EFEC;
+    --mmrf-dot: #E5D1D7;
+    --mmrf-main: #702C45;
+    --mmrf-ink: #542237;
+    --mmrf-gift: #702C45;
+    --mmrf-giftlight: #B96980;
+    --mmrf-ribbon: #292329;
+    --mmrf-ribbonlight: #777078;
+    --mmrf-tag: #EBDDD9;
+    --mmrf-tagink: #702C45;
+    --mmrf-body: #49353D;
+    --mmrf-card1: #EED6DF;
+    --mmrf-card2: #E4DCE2;
+    --mmrf-card3: #EFE1D8;
+    --mmrf-accent1: #702C45;
+    --mmrf-accent2: #554454;
+    --mmrf-accent3: #805343;
+}
+
+.memoryframe[theme="vintage-denim"] {
+    --mmrf-paper: #F1E8D9;
+    --mmrf-dot: #D8D2C7;
+    --mmrf-main: #344D65;
+    --mmrf-ink: #344D65;
+    --mmrf-gift: #344D65;
+    --mmrf-giftlight: #819BB1;
+    --mmrf-ribbon: #C1A17B;
+    --mmrf-ribbonlight: #E6C9A3;
+    --mmrf-tag: #E8D5B6;
+    --mmrf-tagink: #674A30;
+    --mmrf-body: #49443D;
+    --mmrf-card1: #DCE5EB;
+    --mmrf-card2: #E9DCC9;
+    --mmrf-card3: #E4E0D6;
+    --mmrf-accent1: #344D65;
+    --mmrf-accent2: #78583B;
+    --mmrf-accent3: #655C4E;
+}
+
+.memoryframe[theme="dirty-martini"] {
+    --mmrf-paper: #F0EBDD;
+    --mmrf-dot: #D9D9C6;
+    --mmrf-main: #536044;
+    --mmrf-ink: #343C30;
+    --mmrf-gift: #818B60;
+    --mmrf-giftlight: #B8C19B;
+    --mmrf-ribbon: #C6BB8B;
+    --mmrf-ribbonlight: #E9DFC0;
+    --mmrf-tag: #E4D7AF;
+    --mmrf-tagink: #514B32;
+    --mmrf-body: #45483A;
+    --mmrf-card1: #E1E5D4;
+    --mmrf-card2: #E9E1C9;
+    --mmrf-card3: #D9DFD2;
+    --mmrf-accent1: #536044;
+    --mmrf-accent2: #71613D;
+    --mmrf-accent3: #465742;
+}
+
+.memoryframe[theme="chrome-hearts"] {
+    --mmrf-paper: #F0F0F0;
+    --mmrf-dot: #D4D5D8;
+    --mmrf-main: #35363C;
+    --mmrf-ink: #252525;
+    --mmrf-gift: #252525;
+    --mmrf-giftlight: #777981;
+    --mmrf-ribbon: #C4C6CC;
+    --mmrf-ribbonlight: #F5F5F7;
+    --mmrf-tag: #D9DBE0;
+    --mmrf-tagink: #35363C;
+    --mmrf-body: #35363C;
+    --mmrf-card1: #E1E2E6;
+    --mmrf-card2: #D4D6DB;
+    --mmrf-card3: #E9E9EB;
+    --mmrf-accent1: #35363C;
+    --mmrf-accent2: #454851;
+    --mmrf-accent3: #55565C;
+}
+
+.memoryframe[theme="burnt-espresso"] {
+    --mmrf-paper: #EDE0CF;
+    --mmrf-dot: #D8C5B2;
+    --mmrf-main: #624437;
+    --mmrf-ink: #392C29;
+    --mmrf-gift: #805748;
+    --mmrf-giftlight: #BB906B;
+    --mmrf-ribbon: #392C29;
+    --mmrf-ribbonlight: #84675A;
+    --mmrf-tag: #E5C8A2;
+    --mmrf-tagink: #624437;
+    --mmrf-body: #4E3A32;
+    --mmrf-card1: #E5D1BD;
+    --mmrf-card2: #DCC7B8;
+    --mmrf-card3: #EBDCC9;
+    --mmrf-accent1: #624437;
+    --mmrf-accent2: #79503B;
+    --mmrf-accent3: #705331;
+}
+
+.memoryframe[theme="after-hours"] {
+    --mmrf-paper: #EDEAF3;
+    --mmrf-dot: #D8D2E5;
+    --mmrf-main: #64547E;
+    --mmrf-ink: #423653;
+    --mmrf-gift: #423653;
+    --mmrf-giftlight: #80729B;
+    --mmrf-ribbon: #A39AC1;
+    --mmrf-ribbonlight: #D7D0E8;
+    --mmrf-tag: #DBD4EA;
+    --mmrf-tagink: #51436D;
+    --mmrf-body: #463D55;
+    --mmrf-card1: #E2DCEC;
+    --mmrf-card2: #D8DFEA;
+    --mmrf-card3: #E9DFE7;
+    --mmrf-accent1: #64547E;
+    --mmrf-accent2: #475C78;
+    --mmrf-accent3: #79566F;
+}
+
+.memoryframe[theme="retro-valentine"] {
+    --mmrf-paper: #F4E6D1;
+    --mmrf-dot: #E3D1C0;
+    --mmrf-main: #812E3E;
+    --mmrf-ink: #702638;
+    --mmrf-gift: #812E3E;
+    --mmrf-giftlight: #DB8898;
+    --mmrf-ribbon: #7896A8;
+    --mmrf-ribbonlight: #BDD0DB;
+    --mmrf-tag: #EBD5A8;
+    --mmrf-tagink: #69482F;
+    --mmrf-body: #55443D;
+    --mmrf-card1: #F0D4D8;
+    --mmrf-card2: #DCE5E9;
+    --mmrf-card3: #EEDFC3;
+    --mmrf-accent1: #812E3E;
+    --mmrf-accent2: #45677B;
+    --mmrf-accent3: #785333;
+}
+
+.memoryframe[theme="mint-chocolate"] {
+    --mmrf-paper: #EFF9F3;
+    --mmrf-dot: #C5DED0;
+    --mmrf-main: #795548;
+    --mmrf-ink: #624438;
+    --mmrf-gift: #9ED8C0;
+    --mmrf-giftlight: #D1F0E1;
+    --mmrf-ribbon: #795548;
+    --mmrf-ribbonlight: #B8957D;
+    --mmrf-tag: #DCC3AC;
+    --mmrf-tagink: #624438;
+    --mmrf-body: #624438;
+    --mmrf-card1: #DDF3E8;
+    --mmrf-card2: #EAD8CA;
+    --mmrf-card3: #E7F5EE;
+    --mmrf-accent1: #527D69;
+    --mmrf-accent2: #795548;
+    --mmrf-accent3: #628F7F;
+}
+
+.memoryframe[theme="midnight-blue"] {
+    --mmrf-paper: #25334B;
+    --mmrf-dot: #394B65;
+    --mmrf-main: #DCE5F6;
+    --mmrf-ink: #A9BCD9;
+    --mmrf-gift: #526C99;
+    --mmrf-giftlight: #394B65;
+    --mmrf-ribbon: #A9BCD9;
+    --mmrf-ribbonlight: #DCE5F6;
+    --mmrf-tag: #A9BCD9;
+    --mmrf-tagink: #151D30;
+    --mmrf-body: #DCE5F6;
+    --mmrf-card1: #435773;
+    --mmrf-card2: #394B65;
+    --mmrf-card3: #435773;
+    --mmrf-accent1: #A9BCD9;
+    --mmrf-accent2: #DCE5F6;
+    --mmrf-accent3: #A9BCD9;
+    --mmrf-answer-bg: #D5DFEE;
+    --mmrf-answer-ink: #293B55;
+}
+
+.memoryframe[theme="dark-cherry"] {
+    --mmrf-paper: #35232E;
+    --mmrf-dot: #503342;
+    --mmrf-main: #F3CCD7;
+    --mmrf-ink: #D898AA;
+    --mmrf-gift: #A34A65;
+    --mmrf-giftlight: #503342;
+    --mmrf-ribbon: #D898AA;
+    --mmrf-ribbonlight: #F3CCD7;
+    --mmrf-tag: #D898AA;
+    --mmrf-tagink: #21151D;
+    --mmrf-body: #F3CCD7;
+    --mmrf-card1: #624052;
+    --mmrf-card2: #503342;
+    --mmrf-card3: #624052;
+    --mmrf-accent1: #D898AA;
+    --mmrf-accent2: #F3CCD7;
+    --mmrf-accent3: #D898AA;
+    --mmrf-answer-bg: #EAD2DB;
+    --mmrf-answer-ink: #623345;
+}
+
+.memoryframe[theme="dark-matcha"] {
+    --mmrf-paper: #29372B;
+    --mmrf-dot: #3D5039;
+    --mmrf-main: #DCE8CB;
+    --mmrf-ink: #B8C99A;
+    --mmrf-gift: #6B865C;
+    --mmrf-giftlight: #3D5039;
+    --mmrf-ribbon: #B8C99A;
+    --mmrf-ribbonlight: #DCE8CB;
+    --mmrf-tag: #B8C99A;
+    --mmrf-tagink: #1B241D;
+    --mmrf-body: #DCE8CB;
+    --mmrf-card1: #485C42;
+    --mmrf-card2: #3D5039;
+    --mmrf-card3: #485C42;
+    --mmrf-accent1: #B8C99A;
+    --mmrf-accent2: #DCE8CB;
+    --mmrf-accent3: #B8C99A;
+    --mmrf-answer-bg: #D9E2CD;
+    --mmrf-answer-ink: #34432E;
+}
+
+.memoryframe[theme="black-chocolate"] {
+    --mmrf-paper: #382A24;
+    --mmrf-dot: #503B30;
+    --mmrf-main: #EBD5BD;
+    --mmrf-ink: #C69A70;
+    --mmrf-gift: #90664C;
+    --mmrf-giftlight: #503B30;
+    --mmrf-ribbon: #C69A70;
+    --mmrf-ribbonlight: #EBD5BD;
+    --mmrf-tag: #C69A70;
+    --mmrf-tagink: #251C19;
+    --mmrf-body: #EBD5BD;
+    --mmrf-card1: #60483A;
+    --mmrf-card2: #503B30;
+    --mmrf-card3: #60483A;
+    --mmrf-accent1: #C69A70;
+    --mmrf-accent2: #EBD5BD;
+    --mmrf-accent3: #C69A70;
+    --mmrf-answer-bg: #E5D5C4;
+    --mmrf-answer-ink: #594034;
+}
+
+.memoryframe[theme="dark-amethyst"] {
+    --mmrf-paper: #33283F;
+    --mmrf-dot: #493957;
+    --mmrf-main: #E5D8F7;
+    --mmrf-ink: #BDA5E3;
+    --mmrf-gift: #8066A0;
+    --mmrf-giftlight: #493957;
+    --mmrf-ribbon: #BDA5E3;
+    --mmrf-ribbonlight: #E5D8F7;
+    --mmrf-tag: #BDA5E3;
+    --mmrf-tagink: #211A2D;
+    --mmrf-body: #E5D8F7;
+    --mmrf-card1: #574368;
+    --mmrf-card2: #493957;
+    --mmrf-card3: #574368;
+    --mmrf-accent1: #BDA5E3;
+    --mmrf-accent2: #E5D8F7;
+    --mmrf-accent3: #BDA5E3;
+    --mmrf-answer-bg: #E0D5EE;
+    --mmrf-answer-ink: #4D3B63;
+}
+
+.memoryframe[theme="obsidian-silver"] {
+    --mmrf-paper: #29292D;
+    --mmrf-dot: #414147;
+    --mmrf-main: #F4F4F6;
+    --mmrf-ink: #C9CBD2;
+    --mmrf-gift: #55555E;
+    --mmrf-giftlight: #777780;
+    --mmrf-ribbon: #E4E5EB;
+    --mmrf-ribbonlight: #F5F5F7;
+    --mmrf-tag: #E4E5EB;
+    --mmrf-tagink: #171719;
+    --mmrf-body: #ECECF0;
+    --mmrf-card1: #414148;
+    --mmrf-card2: #414147;
+    --mmrf-card3: #414148;
+    --mmrf-accent1: #C9CBD2;
+    --mmrf-accent2: #ECECF0;
+    --mmrf-accent3: #C9CBD2;
+    --mmrf-answer-bg: #DADCE1;
+    --mmrf-answer-ink: #35363C;
+}
+
+.memoryframe[theme="black-pumpkin"] {
+    --mmrf-paper: #29292B;
+    --mmrf-dot: #49413A;
+    --mmrf-main: #F9DFBE;
+    --mmrf-ink: #F4B879;
+    --mmrf-gift: #ED8B32;
+    --mmrf-giftlight: #FFB76B;
+    --mmrf-ribbon: #414146;
+    --mmrf-ribbonlight: #77777D;
+    --mmrf-tag: #F4B879;
+    --mmrf-tagink: #70401D;
+    --mmrf-body: #F9DFBE;
+    --mmrf-card1: #484039;
+    --mmrf-card2: #55483D;
+    --mmrf-card3: #4C4037;
+    --mmrf-accent1: #F4B879;
+    --mmrf-accent2: #F9DFBE;
+    --mmrf-accent3: #F4B879;
+    --mmrf-answer-bg: #F9DFBE;
+    --mmrf-answer-ink: #70401D;
+}
+
+.memoryframe .memoryhead {
+    text-align: center;
+    padding: 5px 0 0;
+}
+
+.memoryframe .memoryhead p.mmrftitle {
+    font-family: "Nunito", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: var(--mmrf-main);
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+.memoryframe .memoryhead .memorytitle {
+    font-family: "Balsamiq Sans", "Comic Sans MS", sans-serif;
+    font-size: clamp(30px, 7vw, 65px);
+    font-weight: 700;
+    color: var(--mmrf-main);
+    text-shadow: 3px 3px var(--mmrf-dot);
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.memoryframe .memoryhead p.mmrfsubtitle {
+    font-family: "Nunito", sans-serif;
+    font-size: 14px;
+    color: var(--mmrf-body);
+    font-style: italic;
+}
+
+.memoryframe .memoryhead .memoryname {
+    display: inline-block;
+    background: var(--mmrf-tag);
+    color: var(--mmrf-tagink);
+    padding: 5px 25px;
+    border-radius: 30px;
+    margin-top: 18px;
+    font-family: "Nunito", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.memoryframe summary::-webkit-details-marker {
+    display: none;
+}
+
+.memoryframe summary::marker {
+    content: "";
+}
+
+.memoryframe details.memorybox {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.memoryframe details.memorybox > summary {
+    display: block;
+    list-style: none;
+    cursor: pointer;
+    text-align: center;
+    padding: 0 0 15px;
+}
+
+.memoryframe details.memorybox > summary .memorygift {
+    position: relative;
+    width: 250px;
+    max-width: 100%;
+    height: 215px;
+    margin: 5px auto 0;
+    transform-origin: 50% 85%;
+    transition: .5s ease both;
+}
+
+.memoryframe details.memorybox > summary .memorygift::before {
+    content: "";
+    position: absolute;
+    bottom: 7px;
+    left: 12%;
+    width: 76%;
+    height: 16px;
+    background: var(--mmrf-gift);
+    border-radius: 50%;
+    filter: blur(5px);
+    opacity: .4;
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorygiftbody {
+    position: absolute;
+    bottom: 20px;
+    left: 8%;
+    width: 84%;
+    height: 115px;
+    background: linear-gradient(110deg, var(--mmrf-giftlight), var(--mmrf-gift));
+    border: 1px solid var(--mmrf-gift);
+    border-radius: 5px 5px 16px 16px;
+    box-sizing: border-box;
+    overflow: hidden;
+    box-shadow: inset -12px 0 0 #00000008, 0 6px 12px #00000012;
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorygiftbody::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(#FFFFFF 2px, transparent 2px);
+    background-size: 23px 23px;
+    opacity: .8;
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorygiftbody .memoryribbon {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 42%;
+    width: 16%;
+    background: linear-gradient(90deg, var(--mmrf-ribbon), var(--mmrf-ribbonlight), var(--mmrf-ribbon));
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorygiftbody .memorytag {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%) rotate(-5deg);
+    background: var(--mmrf-tag);
+    border: 1px solid #00000008;
+    border-radius: 4px;
+    padding: 7px 15px;
+    font-family: "Balsamiq Sans", sans-serif;
+    font-size: 12px;
+    color: var(--mmrf-tagink);
+    line-height: 1.5;
+    box-shadow: 1px 2px 4px #00000012;
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorylid {
+    position: absolute;
+    bottom: 125px;
+    left: 3%;
+    width: 94%;
+    height: 40px;
+    transition: transform .65s cubic-bezier(.2,.8,.2,1);
+    z-index: 3;
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorylid::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background: linear-gradient(180deg, var(--mmrf-giftlight),var(--mmrf-gift));
+    border: 1px solid var(--mmrf-gift);
+    border-radius: 9px;
+    box-sizing: border-box;
+    box-shadow: 0 5px 5px #00000015;
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorylid .memoryribbon {
+    position: absolute;
+    bottom: 0;
+    left: 42%;
+    width: 16%;
+    height: 40px;
+    background: linear-gradient(90deg, var(--mmrf-ribbon), var(--mmrf-ribbonlight), var(--mmrf-ribbon));
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorylid .memorybow {
+    position: absolute;
+    left: 50%;
+    bottom: 32px;
+    width: 65px;
+    height: 42px;
+    border: 1px solid var(--mmrf-ribbon);
+    box-shadow: inset 0 -5px 8px #00000008;
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorylid .memorybow[l] {
+    transform: translateX(-95%) rotate(22deg);
+    background: linear-gradient(135deg, var(--mmrf-ribbonlight), var(--mmrf-ribbon));
+    border-radius: 60% 55% 15% 60%;
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorylid .memorybow[r] {
+    transform: translateX(-5%) rotate(-22deg);
+    background: linear-gradient(225deg, var(--mmrf-ribbonlight), var(--mmrf-ribbon));
+    border-radius: 55% 60% 60% 15%;
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorylid .memorybowtail {
+    position: absolute;
+    left: 50%;
+    bottom: 4px;
+    width: 23px;
+    height: 55px;
+    background: var(--mmrf-ribbon);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorylid .memorybowtail[l] {
+    transform: translateX(-110%) rotate(35deg);
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorylid .memorybowtail[r] {
+    transform: translateX(10%) rotate(-35deg);
+}
+
+.memoryframe details.memorybox > summary .memorygift .memorylid .memorybowcenter {
+    position: absolute;
+    left: 50%;
+    bottom: 30px;
+    transform: translateX(-50%);
+    width: 28px;
+    height: 24px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, var(--mmrf-ribbonlight), var(--mmrf-ribbon));
+    border: 1px solid var(--mmrf-ribbon);
+}
+
+.memoryframe details.memorybox > summary h1 {
+    font-family: "Balsamiq Sans", "Comic Sans MS", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--mmrf-main);
+    line-height: 1.4;
+    margin: 0;
+}
+
+.memoryframe details.memorybox > summary h1 + br {
+    display: none;
+}
+
+.memoryframe details.memorybox > summary::after {
+    content: "Click to unwrap my memories ♡";
+    display: block;
+    font-family: "Nunito", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--mmrf-ink);
+    margin-top: 8px;
+}
+
+.memoryframe details.memorybox .memoryinside {
+    padding-top: 10px;
+}
+
+.memoryframe details.memorybox .memoryinside details.memorywrapped {
+    width: 100%;
+    max-width: 400px;
+    margin: 15px auto 25px;
+}
+
+.memoryframe details.memorybox .memoryinside details.memorywrapped > summary {
+    display: block;
+    list-style: none;
+    cursor: pointer;
+    text-align: center;
+    background: var(--mmrf-card2);
+    border: 1px dashed var(--mmrf-accent2);
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.memoryframe details.memorybox .memoryinside details.memorywrapped > summary::before {
+    content: "📷 My Wrapped 2026";
+    font-family: "Balsamiq Sans", sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--mmrf-accent2);
+}
+
+.memoryframe details.memorybox .memoryinside details.memorywrapped > summary::after {
+    display: block;
+    content: "Click to reveal my photo ♡";
+    font-family: "Nunito", sans-serif;
+    font-size: 11px;
+    color: var(--mmrf-accent2);
+}
+
+.memoryframe details.memorybox .memoryinside details.memorywrapped .wrappedphoto {
+    text-align: center;
+    padding: 35px 10px 20px;
+}
+
+.memoryframe details.memorybox .memoryinside details.memorywrapped .wrappedphoto .wrappedphotopic {
+    position: relative;
+    display: inline-block;
+    width: 90%;
+    max-width: 320px;
+    background: #fff;
+    padding: 10px 10px 15px;
+    box-sizing: border-box;
+    transform: rotate(-3deg);
+    box-shadow: 3px 5px 12px #00000018;
+}
+
+.memoryframe details.memorybox .memoryinside details.memorywrapped .wrappedphoto .wrappedphotopic::before {
+    content: "";
+    position: absolute;
+    top:-12px;
+    left: 50%;
+    transform: translateX(-50%) rotate(6deg);
+    width: 90px;
+    height: 25px;
+    background: repeating-linear-gradient(90deg, var(--mmrf-ribbon) 0px, var(--mmrf-ribbon) 8px, var(--mmrf-ribbonlight) 8px, var(--mmrf-ribbonlight) 12px);
+    opacity: .8;
+    z-index: 1;
+}
+
+.memoryframe details.memorybox .memoryinside details.memorywrapped .wrappedphoto .wrappedphotopic img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.memoryframe details.memorybox .memoryinside details.memorywrapped .wrappedphoto .wrappedphotopic .wrappedphototxt {
+    font-family: "Balsamiq Sans", sans-serif;
+    color: var(--mmrf-main);
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.memoryframe details.memorybox .memoryinside details.memorywrapped .wrappedphoto .wrappedphotopic::after {
+    content: "🧸";
+    position: absolute;
+    bottom: -12px;
+    right: -10px;
+    font-size: 30px;
+}
+
+.memoryframe details.memorybox .memoryinside .memorycontent {
+    width: 100%;
+}
+
+.memoryframe details.memorybox .memoryinside .memorycontent .memorycard {
+    border: 1px dashed var(--mmrf-accent);
+    border-radius: 15px;
+    padding: 18px;
+    margin: 20px 0;
+    background: var(--mmrf-card);
+}
+
+.memoryframe details.memorybox .memoryinside .memorycontent .memorycard:nth-of-type(3n/**/+1) {
+    --mmrf-card: var(--mmrf-card1);
+    --mmrf-accent: var(--mmrf-accent1);
+}
+
+.memoryframe details.memorybox .memoryinside .memorycontent .memorycard:nth-of-type(3n/**/+2) {
+    --mmrf-card: var(--mmrf-card2);
+    --mmrf-accent: var(--mmrf-accent2);
+}
+
+.memoryframe details.memorybox .memoryinside .memorycontent .memorycard:nth-of-type(3n/**/+3) {
+    --mmrf-card: var(--mmrf-card3);
+    --mmrf-accent: var(--mmrf-accent3);
+}
+
+.memoryframe details.memorybox .memoryinside .memorycontent .memorycard .memorynumber {
+    font-family: "Nunito", sans-serif;
+    color: var(--mmrf-accent);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.memoryframe details.memorybox .memoryinside .memorycontent .memorycard .memoryheading {
+    font-family: "Balsamiq Sans", sans-serif;
+    color: var(--mmrf-accent);
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 8px 0 15px;
+}
+
+.memoryframe details.memorybox .memoryinside .memorycontent .memorycard .memoryanswer {
+    background: var(--mmrf-answer-bg, #FFFDF9);
+    color: var(--mmrf-answer-ink, var(--mmrf-body));
+    border-radius: 10px;
+    padding: 20px;
+    text-align: left;
+}
+
+.memoryframe details.memorybox .memoryinside .memorycontent .memorycard .memoryanswer .memoryquestion {
+    font-weight: bold;
+    color: var(--mmrf-answer-ink, var(--mmrf-accent));
+    margin-bottom: 12px;
+}
+
+.memoryframe details.memorybox .memoryinside .memorycontent .memorycard .memoryanswer .memorytext {
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
+
+.memoryframe details.memorybox:not([open]) > summary .memorygift {
+    animation: memoryshake 2.5s ease-in-out infinite;
+}
+
+.memoryframe details.memorybox:not([open]) > summary:hover .memorygift {
+    animation: memorywiggle .45s ease-in-out infinite;
+}
+
+.memoryframe details.memorybox[open] > summary::after {
+    content: "Click to close my memories ♡";
+}
+
+.memoryframe details.memorybox[open] > summary .memorygift {
+    margin-top: 75px !important;
+    animation: none;
+}
+
+.memoryframe details.memorybox[open] > summary .memorygift .memorylid {
+    transform: translate(20px,-65px) rotate(13deg) !important;
+}
+
+.memoryframe details.memorybox[open] .memoryinside {
+    animation: memoryreveal .7s ease both;
+}
+
+.memoryframe details.memorybox[open] .memoryinside details.memorywrapped[open] > summary::after {
+    content: "Click to hide my photo ♡";
+}
+
+.memoryframe details.memorybox[open] .memoryinside details.memorywrapped[open] .wrappedphoto {
+    animation: memoryreveal .5s ease both;
 }
 
 @media (max-width: 980px) {
     .memoryframe {
         padding: 18px !important;
+    }
 
-        .memoryhead .memorytitle { font-size: 32px !important; }
-        details.memorybox .memoryinside .memorycontent .memorycard {
-            .memoryheading { font-size: 22px; }
-            .memoryanswer { padding: 14px; }
-        }
+    .memoryframe .memoryhead .memorytitle {
+        font-size: 32px !important;
+    }
+
+    .memoryframe details.memorybox .memoryinside .memorycontent .memorycard .memoryheading {
+        font-size: 22px;
+    }
+
+    .memoryframe details.memorybox .memoryinside .memorycontent .memorycard .memoryanswer {
+        padding: 14px;
     }
 }
 
-@media(prefers-reduced-motion:reduce) {
-    .memoryframe * { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion:reduce) {
+    .memoryframe * {
+        animation: none !important;
+        transition: none !important;
+    }
 }
