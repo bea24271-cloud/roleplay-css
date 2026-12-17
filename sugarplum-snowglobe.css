@@ -46,3 +46,5 @@
 .sugarplumrp .sp-glass>i:nth-of-type(40){left:43%;width:6px;height:6px;animation-duration:6.8s;animation-delay:-30.81s}
 .sugarplumrp .sp-glass>i:nth-of-type(41){left:80%;width:2px;height:2px;animation-duration:7.5s;animation-delay:-31.60s}
 .sugarplumrp .sp-glass>i:nth-of-type(42){left:17%;width:3px;height:3px;animation-duration:8.2s;animation-delay:-32.39s}
+
+.sugarplumrp .sp-scene{height:auto!important;aspect-ratio:auto!important;padding:0!important}.sugarplumrp .sp-scene:before{content:"";display:block;padding-top:97.222222%}.sugarplumrp .sp-glass{height:75.428571%!important;width:73.333333%!important;aspect-ratio:auto!important;min-height:0!important;max-height:none!important;padding:0!important;overflow:hidden!important}.sugarplumrp .sp-glass img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;max-height:100%!important;max-width:100%!important;object-fit:cover!important}.sugarplumrp .sp-glass{isolation:isolate}
