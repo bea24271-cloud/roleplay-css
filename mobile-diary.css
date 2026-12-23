@@ -1,4 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Athiti:wght@400;500&family=Anuphan:wght@400&family=Chakra+Petch:wght@400&family=Silkscreen&display=swap");
+.post_body:has(.mobilediary) br:not(.mobilediary br){display:none!important;}
 .mobilediary{--md-accent:#f6e58d;--md-text:#dddddd;--md-screen:#282828;--md-width:470px;--md-font:Athiti;--md-weight:400;--md-size:14px;--md-tone:grayscale(1);--md-x1:50%;--md-y1:40%;--md-z1:1;--md-x2:50%;--md-y2:40%;--md-z2:1;width:100%;max-width:var(--md-width);margin:0 auto;box-sizing:border-box;height:auto;min-height:0;padding:0}
 .mobilediary .md-head{display:grid;grid-template-columns:1.25fr 1fr;gap:5px;width:100%;max-width:300px;margin:0 auto 25px}
 .mobilediary .md-photo{height:130px;overflow:hidden;border-radius:6px}
