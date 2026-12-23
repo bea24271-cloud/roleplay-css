@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Athiti:wght@400;500&family=Anuphan:wght@400&family=Chakra+Petch:wght@400&family=Silkscreen&display=swap");
+.mobilediary{--md-accent:#f6e58d;--md-text:#dddddd;--md-screen:#282828;--md-width:470px;--md-font:Athiti;--md-weight:400;--md-size:14px;--md-tone:grayscale(1);--md-x1:50%;--md-y1:40%;--md-z1:1;--md-x2:50%;--md-y2:40%;--md-z2:1;width:100%;max-width:var(--md-width);margin:0 auto;box-sizing:border-box;height:auto;min-height:0;padding:0}
+.mobilediary .md-head{display:grid;grid-template-columns:1.25fr 1fr;gap:5px;width:100%;max-width:300px;margin:0 auto 25px}
+.mobilediary .md-photo{height:130px;overflow:hidden;border-radius:6px}
+.mobilediary .md-right{display:grid;grid-template-rows:60px 65px;gap:5px;min-width:0}
+.mobilediary .md-photo img,.mobilediary .md-small img{display:block;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;filter:var(--md-tone)}
+.mobilediary .md-photo img{object-position:var(--md-x1) var(--md-y1);transform:scale(var(--md-z1));transform-origin:var(--md-x1) var(--md-y1)}
+.mobilediary .md-small img{object-position:var(--md-x2) var(--md-y2);transform:scale(var(--md-z2));transform-origin:var(--md-x2) var(--md-y2)}
+.mobilediary .md-small{border-radius:6px;overflow:hidden}
+.mobilediary .md-screen{box-sizing:border-box;background:var(--md-screen);border-radius:6px;padding:7px 11px;color:var(--md-accent)}
+.mobilediary .md-status{display:flex;justify-content:space-between;align-items:center;font:8px Silkscreen,monospace}
+.mobilediary .md-clock{font:23px/1.2 Silkscreen,monospace;margin-top:3px}
+.mobilediary .md-blink{animation:mdBlink 2s steps(1) infinite}
+.mobilediary .md-story{font-family:var(--md-font),sans-serif!important;font-size:var(--md-size);font-weight:var(--md-weight);line-height:1.7;color:var(--md-text);text-align:justify;white-space:normal;overflow-wrap:break-word}
+.mobilediary .md-note{text-align:right;font:11px/1.5 Silkscreen,Athiti,sans-serif;color:var(--md-accent);margin-top:20px}
+.mobilediary .md-head>br,.mobilediary .md-right>br,.mobilediary .md-screen>br,.mobilediary .md-status>br{display:none!important}
+@keyframes mdBlink{50%{opacity:.25}
+}
+@media(prefers-reduced-motion:reduce){.mobilediary .md-blink{animation:none}
+}
