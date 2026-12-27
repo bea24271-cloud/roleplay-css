@@ -19,3 +19,7 @@
 }
 @media(prefers-reduced-motion:reduce){.mobilediary .md-blink{animation:none}
 }
+
+@font-face{font-family:MDAthitiQuote;src:url('https://fonts.gstatic.com/s/athiti/v14/pe0sMISdLIZIv1wA-DFyAg.ttf') format('truetype');font-style:normal;font-weight:100 500;font-display:swap;unicode-range:U+0022}
+@font-face{font-family:MDAthitiQuote;src:url('https://fonts.gstatic.com/s/athiti/v14/pe0sMISdLIZIv1wAsDdyAg.ttf') format('truetype');font-style:normal;font-weight:600 900;font-display:swap;unicode-range:U+0022}
+.mobilediary:is(:not([style*="--md-font"]),[style*="--md-font:Athiti" i],[style*="--md-font: Athiti" i]) .md-story,.mobilediary:is(:not([style*="--md-font"]),[style*="--md-font:Athiti" i],[style*="--md-font: Athiti" i]) .md-story .mycode_b,.mobilediary:is(:not([style*="--md-font"]),[style*="--md-font:Athiti" i],[style*="--md-font: Athiti" i]) .md-story b,.mobilediary:is(:not([style*="--md-font"]),[style*="--md-font:Athiti" i],[style*="--md-font: Athiti" i]) .md-story strong{font-family:MDAthitiQuote,var(--md-font),sans-serif!important}
