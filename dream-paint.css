@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Athiti:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&family=Mali:wght@400;500;600;700&family=Kodchasan:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600;700&display=swap');
+@font-face{font-family:DPQuote;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold");font-weight:700;unicode-range:U+0022}
+.dreampaint{--dp-main:#a8c9ed;--dp-secondary:#edc4df;--dp-accent:#9b789a;--dp-storyfont:Athiti;--dp-size:13px;--dp-mid:color-mix(in srgb,color-mix(in srgb,var(--dp-main),var(--dp-secondary)) 60%,#b9a9e9);--dp-scrolltrack:color-mix(in srgb,var(--dp-accent) 12%,white);--dp-scrolllight:color-mix(in srgb,var(--dp-accent) 25%,white);--dp-scrollthumb:color-mix(in srgb,var(--dp-accent) 65%,white);width:100%;max-width:440px;margin:0 auto!important;padding:0!important;background:#efedf5;color:#72718a;border:1px solid #9b9cc0;border-radius:9px;box-shadow:0 0 0 2px #d5d4e6;overflow:hidden;font-family:Quicksand,sans-serif;text-align:left;box-sizing:border-box}
+.dreampaint *{box-sizing:border-box}
+.dreampaint .dp-bar{display:flex;align-items:center;justify-content:space-between;gap:5px;background:linear-gradient(100deg,var(--dp-main),var(--dp-mid) 65%,var(--dp-secondary));padding:10px 12px;color:white;font-size:12px;font-weight:700;letter-spacing:.4px;border-bottom:1px solid #999abe}
+.dreampaint .dp-controls{letter-spacing:5px;white-space:nowrap;font-size:14px}
+.dreampaint .dp-workspace{display:flex;align-items:stretch;gap:7px;padding:9px}
+.dreampaint .dp-tools{width:37px;flex-shrink:0;display:flex;flex-direction:column;gap:4px}
+.dreampaint .dp-tool{height:32px;display:flex;align-items:center;justify-content:center;background:linear-gradient(white,#efedf7);border:1px solid #d3cee2;border-radius:3px;color:#8279a9;font:16px Arial,sans-serif}
+.dreampaint .dp-tool:nth-child(1){background:color-mix(in srgb,var(--dp-main) 35%,white);border-color:#c2bed7}
+.dreampaint .dp-tool:nth-child(2){background:color-mix(in srgb,var(--dp-secondary) 35%,white);border-color:#d9c6dc;color:var(--dp-accent)}
+.dreampaint .dp-selected{margin-top:auto;width:32px;height:32px;background:color-mix(in srgb,var(--dp-main) 65%,white);border:4px solid white;outline:1px solid #b8b5ce;border-radius:2px}
+.dreampaint .dp-canvas{flex:1;min-width:0;background:#fdfcfd;border:1px solid #b8b5ce;border-radius:3px;overflow:hidden}
+.dreampaint .dp-profile{display:flex;align-items:center;gap:12px;padding:12px;background:linear-gradient(120deg,color-mix(in srgb,var(--dp-main) 40%,white),color-mix(in srgb,var(--dp-secondary) 40%,white))}
+.dreampaint .dp-photo{width:112px;height:108px;flex-shrink:0;background-repeat:no-repeat;background-position:center;background-size:cover;border:3px solid white;border-radius:3px;box-shadow:0 0 0 1px #c5ccdf}
+.dreampaint .dp-info{flex:1;min-width:0;overflow-wrap:anywhere}
+.dreampaint .dp-caption{font-size:9px;letter-spacing:1.5px;color:#a28cae}
+.dreampaint .dp-name{font:500 17px/1.3 Quicksand,sans-serif;color:#7789a3;margin:4px 0;letter-spacing:0}
+.dreampaint .dp-line{height:1px;background:color-mix(in srgb,var(--dp-accent) 40%,white);margin:9px 0}
+.dreampaint .dp-subtitle{font-size:11px;color:#9b8ba4;line-height:1.5}
+.dreampaint .dp-date{font-size:9px;color:#b28ba7;margin-top:5px;letter-spacing:.5px}
+.dreampaint .dp-story{padding:19px 16px;color:#777381;font:500 var(--dp-size)/1.65 var(--dp-storyfont),sans-serif;text-align:justify;overflow-wrap:anywhere;max-height:220px;overflow-y:auto;overflow-x:hidden;scrollbar-width:auto;scrollbar-color:auto}
+.dreampaint .dp-story::-webkit-scrollbar{display:block!important;width:12px;height:0}
+.dreampaint .dp-story::-webkit-scrollbar-track{background:var(--dp-scrolltrack);border-left:1px solid var(--dp-scrolllight)}
+.dreampaint .dp-story::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--dp-scrolllight),var(--dp-scrollthumb));border:2px solid var(--dp-scrolltrack);border-radius:4px;box-shadow:inset 0 0 0 1px var(--dp-scrollthumb)}
+.dreampaint .dp-story::-webkit-scrollbar-thumb:hover{background:color-mix(in srgb,var(--dp-accent) 80%,white)}
+.dreampaint .dp-story::-webkit-scrollbar-button{display:none}
+@supports not selector(::-webkit-scrollbar){.dreampaint .dp-story{scrollbar-width:thin;scrollbar-color:var(--dp-scrollthumb) var(--dp-scrolltrack)}}
+.dreampaint .dp-story b,.dreampaint .dp-story strong,.dreampaint .dp-story .mycode_b{font-family:DPQuote,var(--dp-storyfont),sans-serif!important;font-weight:700;color:var(--dp-accent)}
+.dreampaint .dp-palette{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;padding:3px 12px 12px}
+.dreampaint .dp-color{display:block;width:22px;height:20px;border:1px solid #b8afc4;border-radius:2px;box-shadow:inset 0 0 0 1px #ffffff66}
+.dreampaint .dp-color:nth-child(1){background:color-mix(in srgb,var(--dp-secondary) 85%,var(--dp-accent))}
+.dreampaint .dp-color:nth-child(2){background:color-mix(in srgb,var(--dp-secondary) 55%,white)}
+.dreampaint .dp-color:nth-child(3){background:color-mix(in srgb,var(--dp-mid) 65%,white)}
+.dreampaint .dp-color:nth-child(4){background:var(--dp-main)}
+.dreampaint .dp-color:nth-child(5){background:color-mix(in srgb,var(--dp-main) 45%,#eafff5)}
+.dreampaint .dp-color:nth-child(6){background:color-mix(in srgb,var(--dp-main) 20%,#c5e3da)}
+.dreampaint .dp-color:nth-child(7){background:color-mix(in srgb,var(--dp-secondary) 20%,#f4e9b8)}
+.dreampaint .dp-color:nth-child(8){background:white}
+.dreampaint .dp-footer{border-top:1px solid #ccc7dc;background:#e8e6ef;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;font-size:10px;color:#827b95}
+.dreampaint .dp-note{font-family:Athiti,sans-serif;font-size:12px;overflow-wrap:anywhere}
+.dreampaint .dp-zoom{font-size:10px;white-space:nowrap}
+.dreampaint>br,.dreampaint .dp-bar>br,.dreampaint .dp-workspace>br,.dreampaint .dp-tools>br,.dreampaint .dp-profile>br,.dreampaint .dp-info>br,.dreampaint .dp-palette>br,.dreampaint .dp-footer>br{display:none!important}
+@media(max-width:380px){.dreampaint .dp-photo{width:85px;height:85px}.dreampaint .dp-name{font-size:15px}.dreampaint .dp-tools{width:30px}.dreampaint .dp-selected{width:26px;height:26px}.dreampaint .dp-story{padding:15px 12px}.dreampaint .dp-caption{font-size:8px}}
